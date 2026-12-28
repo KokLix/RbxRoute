@@ -1,0 +1,6 @@
+# Closed-source release repo — keep source files out.
+*
+!README.md
+!.gitignore
+!assets/
+!assets/*.png
